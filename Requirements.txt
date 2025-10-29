@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-core
+google-generativeai
+langchain-google-genai
+python-dotenv
+pydantic
+IPython
+graphviz
